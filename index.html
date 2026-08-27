@@ -22,6 +22,22 @@
   @keyframes heroIn { from { opacity:0; transform:translateY(34px) scale(.97) } to { opacity:1; transform:none } }
   @keyframes waPulse { 0% { transform:scale(1); opacity:.55 } 70% { transform:scale(1.9); opacity:0 } 100% { transform:scale(1.9); opacity:0 } }
   @keyframes vspin { to { transform:translate(-50%,-50%) rotate(360deg) } }
+  @media (max-width: 620px) {
+    section[data-screen-label="Who We Are"], section[data-screen-label="What We Offer"], section[data-screen-label="Our Value"],
+    section[data-screen-label="Dokumentasi"], section[data-screen-label="Proses Layanan"], section[data-screen-label="FAQ"],
+    section[data-screen-label="Lokasi Kami"] { padding-top: 52px !important; padding-bottom: 52px !important; }
+    [data-vidgrid] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+    [data-vwrap] { aspect-ratio: 3 / 4 !important; }
+    [data-svcmedia] { height: 136px !important; }
+    [data-svcbody] { padding: 16px 16px 0 !important; }
+    [data-fcard] { padding: 20px 18px 22px !important; }
+    [data-fcard] > span:first-child { width: 44px !important; height: 44px !important; }
+    [data-vcard] { padding: 22px 20px 24px !important; }
+    [data-herobtns] > a { flex: 1 1 100% !important; justify-content: center !important; }
+    [data-aboutimg] { aspect-ratio: 4 / 3 !important; }
+    [data-map] { min-height: 0 !important; }
+    [data-map]:first-child { height: 100% !important; }
+  }
 
   .m-burger { display: none; }
   @media (max-width: 959px) {
@@ -33,6 +49,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Sedotin","description":"Jasa sedot WC, sedot septic tank, dan penyedotan limbah profesional.","areaServed":"Jakarta Selatan dan sekitarnya","geo":{"@type":"GeoCoordinates","latitude":-6.2612974,"longitude":106.8723216},"hasMap":"https://www.google.com/maps?q=-6.2612974,106.8723216&z=17&hl=id","telephone":"+6281234567890","priceRange":"$$","openingHours":"Mo-Su 00:00-23:59"}</script>
 </head>
 <body>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#183020"/><g transform="translate(30,38)"><rect x="0" y="0" width="24" height="18" rx="2" fill="#A8BE63"/><path d="M24 6h8l8 6v6H24z" fill="#6F8F45"/><circle cx="8" cy="21" r="4" fill="#EDF1E8"/><circle cx="32" cy="21" r="4" fill="#EDF1E8"/></g></svg></template>
 <div data-root style="width:100%;position:relative;background:#FFFFFF">
 
   <div data-screen-label="Top Bar" style="background:#142A1B;padding:0 clamp(18px,4.5vw,28px)">
@@ -112,7 +129,7 @@
           </span>
           <h1 style="margin-top:22px;font-size:clamp(31px,4.1vw,52px);font-weight:800;line-height:1.13;letter-spacing:-.025em;color:#FFFFFF;max-width:17ch;text-wrap:balance;animation:heroUp .9s cubic-bezier(.22,.61,.36,1) .24s both">Layanan Sedot WC Profesional, <span style="color:#A8BE63">Cepat, dan Terpercaya</span></h1>
           <p style="margin-top:22px;max-width:492px;font-size:15.5px;line-height:1.8;color:rgba(255,255,255,.74);text-wrap:pretty;animation:heroUp .9s cubic-bezier(.22,.61,.36,1) .4s both">Layanan sedot WC dan penyedotan limbah untuk rumah, kantor, tempat usaha, dan berbagai kebutuhan lainnya dengan proses cepat dan penanganan profesional.</p>
-          <div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;animation:heroUp .9s cubic-bezier(.22,.61,.36,1) .56s both">
+          <div data-herobtns style="margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;animation:heroUp .9s cubic-bezier(.22,.61,.36,1) .56s both">
             <a h target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:#A8BE63;color:#16301D;padding:17px 28px;border-radius:100px;font-size:14px;font-weight:700;transition:background .3s ease, transform .3s ease, box-shadow .3s ease" data-hover="background:#BCCE7E;transform:scale(1.02);box-shadow:0 14px 30px rgba(168,190,99,.3);color:#16301D">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="#16301D"><path d="M17.6 14.3c-.3-.2-1.9-.9-2.1-1-.3-.1-.5-.2-.7.1l-1 1.2c-.2.2-.3.2-.6.1-1.5-.7-2.7-1.9-3.4-3.4-.1-.2-.1-.4.1-.6l1-1c.2-.2.1-.5 0-.7-.1-.2-.8-1.8-1-2.1-.2-.4-.5-.4-.8-.4h-.6c-.3 0-.7.2-1 .5-1.1 1.1-1.3 2.6-.7 4.2.8 2.1 2.7 4.5 5.7 5.9 1.7.8 3.4 1 4.6.1.4-.3.7-.8.8-1.2.1-.4.1-.8 0-1zM12 2a10 10 0 0 0-8.7 15L2 22l5.2-1.3A10 10 0 1 0 12 2z"></path></svg>
               Hubungi WA Kami
@@ -140,21 +157,21 @@
     <section data-screen-label="Tiga Keunggulan" style="background:#FFFFFF;padding:0 0 clamp(56px,6.5vw,88px)">
       <div style="max-width:1280px;margin:0 auto;padding:0 clamp(18px,4.5vw,28px)">
         <div style="margin-top:clamp(-72px,-6vw,-52px);display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px">
-          <div data-reveal="up" data-delay="0" style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;padding:26px 24px 28px;box-shadow:0 18px 40px rgba(24,48,32,.09);transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 26px 50px rgba(24,48,32,.13)">
+          <div data-reveal="up" data-delay="0" data-fcard style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;padding:26px 24px 28px;box-shadow:0 18px 40px rgba(24,48,32,.09);transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 26px 50px rgba(24,48,32,.13)">
             <span style="width:52px;height:52px;border-radius:12px;background:#EEF3E4;display:grid;place-items:center">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6F8F45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path></svg>
             </span>
             <h3 style="margin-top:20px;font-size:16px;font-weight:700;color:#243026">Respon Cepat</h3>
             <p style="margin-top:11px;font-size:13px;line-height:1.75;color:#83907F;text-wrap:pretty">Siap datang ke lokasi dengan cepat dan tepat waktu, termasuk untuk kebutuhan mendesak.</p>
           </div>
-          <div data-reveal="up" data-delay="110" style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;padding:26px 24px 28px;box-shadow:0 18px 40px rgba(24,48,32,.09);transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 26px 50px rgba(24,48,32,.13)">
+          <div data-reveal="up" data-delay="110" data-fcard style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;padding:26px 24px 28px;box-shadow:0 18px 40px rgba(24,48,32,.09);transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 26px 50px rgba(24,48,32,.13)">
             <span style="width:52px;height:52px;border-radius:12px;background:#EEF3E4;display:grid;place-items:center">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6F8F45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"></circle><path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5"></path><path d="M16.5 11.5l1.8 1.8 3.2-3.4"></path></svg>
             </span>
             <h3 style="margin-top:20px;font-size:16px;font-weight:700;color:#243026">Tenaga Profesional</h3>
             <p style="margin-top:11px;font-size:13px;line-height:1.75;color:#83907F;text-wrap:pretty">Dikerjakan tim berpengalaman dan terlatih, dengan peralatan kerja yang memadai.</p>
           </div>
-          <div data-reveal="up" data-delay="220" style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;padding:26px 24px 28px;box-shadow:0 18px 40px rgba(24,48,32,.09);transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 26px 50px rgba(24,48,32,.13)">
+          <div data-reveal="up" data-delay="220" data-fcard style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;padding:26px 24px 28px;box-shadow:0 18px 40px rgba(24,48,32,.09);transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 26px 50px rgba(24,48,32,.13)">
             <span style="width:52px;height:52px;border-radius:12px;background:#EEF3E4;display:grid;place-items:center">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6F8F45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.5 12.5 20 4 11.5V4h7.5z"></path><circle cx="8.5" cy="8.5" r="1.3"></circle></svg>
             </span>
@@ -165,23 +182,23 @@
       </div>
     </section>
 
-    <section data-counters data-reveal="up" data-screen-label="Statistik" style="background:#F5F7F2;padding:clamp(40px,4.5vw,56px) 0">
-      <div style="max-width:1280px;margin:0 auto;padding:0 clamp(18px,4.5vw,28px);display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:32px 20px">
+    <section data-counters data-reveal="up" data-screen-label="Statistik" style="background:#F5F7F2;padding:clamp(34px,4.5vw,56px) 0">
+      <div style="max-width:1280px;margin:0 auto;padding:0 clamp(18px,4.5vw,28px);display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:clamp(22px,3vw,32px) clamp(12px,2vw,20px)">
         <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px">
           <span style="font-size:11.5px;font-weight:600;letter-spacing:.1em;color:#83907F">TAHUN PENGALAMAN</span>
-          <span style="font-size:clamp(32px,3.4vw,42px);font-weight:800;color:#315B3A;line-height:1"><span data-count-to="10" data-count-suffix=" +">10 +</span></span>
+          <span style="font-size:clamp(27px,3.4vw,42px);font-weight:800;color:#315B3A;line-height:1;letter-spacing:-.01em"><span data-count-to="10" data-count-suffix=" +">10 +</span></span>
         </div>
         <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px">
           <span style="font-size:11.5px;font-weight:600;letter-spacing:.1em;color:#83907F">LAYANAN DITANGANI</span>
-          <span style="font-size:clamp(32px,3.4vw,42px);font-weight:800;color:#315B3A;line-height:1"><span data-count-to="1000" data-count-suffix=" +" data-count-sep="dot">1.000 +</span></span>
+          <span style="font-size:clamp(27px,3.4vw,42px);font-weight:800;color:#315B3A;line-height:1;letter-spacing:-.01em"><span data-count-to="1000" data-count-suffix=" +" data-count-sep="dot">1.000 +</span></span>
         </div>
         <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px">
           <span style="font-size:11.5px;font-weight:600;letter-spacing:.1em;color:#83907F">RESPON LAYANAN</span>
-          <span style="font-size:clamp(32px,3.4vw,42px);font-weight:800;color:#315B3A;line-height:1"><span data-count-to="24" data-count-suffix=" Jam">24 Jam</span></span>
+          <span style="font-size:clamp(27px,3.4vw,42px);font-weight:800;color:#315B3A;line-height:1;letter-spacing:-.01em"><span data-count-to="24" data-count-suffix=" Jam">24 Jam</span></span>
         </div>
         <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px">
           <span style="font-size:11.5px;font-weight:600;letter-spacing:.1em;color:#83907F">KOMITMEN PELAYANAN</span>
-          <span style="font-size:clamp(32px,3.4vw,42px);font-weight:800;color:#315B3A;line-height:1"><span data-count-to="100" data-count-suffix="%">100%</span></span>
+          <span style="font-size:clamp(27px,3.4vw,42px);font-weight:800;color:#315B3A;line-height:1;letter-spacing:-.01em"><span data-count-to="100" data-count-suffix="%">100%</span></span>
         </div>
       </div>
     </section>
@@ -189,7 +206,7 @@
     <section id="tentang" data-spy="tentang" data-screen-label="Who We Are" style="background:#FFFFFF;padding:clamp(64px,7.5vw,104px) 0">
       <div style="max-width:1280px;margin:0 auto;padding:0 clamp(18px,4.5vw,28px);display:flex;flex-wrap:wrap;gap:clamp(32px,4vw,64px);align-items:center">
         <div data-reveal="left" style="flex:1 1 400px;min-width:280px">
-          <div style="position:relative;width:100%;max-width:440px;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#5C6A57;box-shadow:0 24px 50px rgba(24,48,32,.14)">
+          <div data-aboutimg style="position:relative;width:100%;max-width:440px;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#5C6A57;box-shadow:0 24px 50px rgba(24,48,32,.14)">
             <div data-parallax="14" style="position:absolute;top:-16px;bottom:-16px;left:0;right:0">
               <img src="assets/v2-8.png" alt="Teknisi Sedotin menangani WC mampet" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block" />
             </div>
@@ -241,10 +258,10 @@
         </div>
         <div style="margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(288px,1fr));gap:20px">
           <article data-reveal="up" data-delay="0" data-hovercard style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease, border-color .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(24,48,32,.12);border-color:#D6E0C8">
-            <div style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
+            <div data-svcmedia style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
               <div data-zoom style="position:absolute;inset:0;transition:transform .7s cubic-bezier(.22,.61,.36,1)"><img src="assets/v2-24.png" alt="Teknisi menyedot WC yang penuh" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block" /></div>
             </div>
-            <div style="padding:22px 22px 0;flex:1">
+            <div data-svcbody style="padding:22px 22px 0;flex:1">
               <h3 style="font-size:16.5px;font-weight:700;color:#243026">Sedot WC Penuh</h3>
               <p style="margin-top:11px;font-size:13px;line-height:1.75;color:#83907F;text-wrap:pretty">Penyedotan septic tank dan WC yang sudah penuh agar kembali berfungsi dengan baik. Siap tangani rumah, kantor, hingga tempat usaha.</p>
             </div>
@@ -254,10 +271,10 @@
             </a>
           </article>
           <article data-reveal="up" data-delay="100" data-hovercard style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease, border-color .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(24,48,32,.12);border-color:#D6E0C8">
-            <div style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
+            <div data-svcmedia style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
               <div data-zoom style="position:absolute;inset:0;transition:transform .7s cubic-bezier(.22,.61,.36,1)"><img src="assets/v1-1_5.png" alt="Truk sedot septic tank di lokasi" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block" /></div>
             </div>
-            <div style="padding:22px 22px 0;flex:1">
+            <div data-svcbody style="padding:22px 22px 0;flex:1">
               <h3 style="font-size:16.5px;font-weight:700;color:#243026">Sedot Septic Tank</h3>
               <p style="margin-top:11px;font-size:13px;line-height:1.75;color:#83907F;text-wrap:pretty">Pengurasan septic tank untuk membantu menjaga sistem sanitasi tetap optimal dan tidak cepat penuh kembali.</p>
             </div>
@@ -267,10 +284,10 @@
             </a>
           </article>
           <article data-reveal="up" data-delay="200" data-hovercard style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease, border-color .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(24,48,32,.12);border-color:#D6E0C8">
-            <div style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
+            <div data-svcmedia style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
               <div data-zoom style="position:absolute;inset:0;transition:transform .7s cubic-bezier(.22,.61,.36,1)"><img src="assets/v2-16.png" alt="Penanganan WC dan saluran mampet" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block" /></div>
             </div>
-            <div style="padding:22px 22px 0;flex:1">
+            <div data-svcbody style="padding:22px 22px 0;flex:1">
               <h3 style="font-size:16.5px;font-weight:700;color:#243026">WC &amp; Saluran Mampet</h3>
               <p style="margin-top:11px;font-size:13px;line-height:1.75;color:#83907F;text-wrap:pretty">Penanganan WC dan saluran yang tersumbat akibat penumpukan atau penyumbatan, termasuk wastafel dan saluran dapur.</p>
             </div>
@@ -280,10 +297,10 @@
             </a>
           </article>
           <article data-reveal="up" data-delay="0" data-hovercard style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease, border-color .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(24,48,32,.12);border-color:#D6E0C8">
-            <div style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
+            <div data-svcmedia style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
               <div data-zoom style="position:absolute;inset:0;transition:transform .7s cubic-bezier(.22,.61,.36,1)"><img src="assets/v1-12.png" alt="Selang penyedotan di saluran air" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block" /></div>
             </div>
-            <div style="padding:22px 22px 0;flex:1">
+            <div data-svcbody style="padding:22px 22px 0;flex:1">
               <h3 style="font-size:16.5px;font-weight:700;color:#243026">Service Saluran Air</h3>
               <p style="margin-top:11px;font-size:13px;line-height:1.75;color:#83907F;text-wrap:pretty">Perbaikan dan pembersihan saluran air yang mengalami gangguan, menggunakan peralatan modern.</p>
             </div>
@@ -293,10 +310,10 @@
             </a>
           </article>
           <article data-reveal="up" data-delay="100" data-hovercard style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease, border-color .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(24,48,32,.12);border-color:#D6E0C8">
-            <div style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
+            <div data-svcmedia style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
               <div data-zoom style="position:absolute;inset:0;transition:transform .7s cubic-bezier(.22,.61,.36,1)"><img src="assets/v1-70.png" alt="Pembersihan septic tank" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block" /></div>
             </div>
-            <div style="padding:22px 22px 0;flex:1">
+            <div data-svcbody style="padding:22px 22px 0;flex:1">
               <h3 style="font-size:16.5px;font-weight:700;color:#243026">Pembersihan Septic Tank</h3>
               <p style="margin-top:11px;font-size:13px;line-height:1.75;color:#83907F;text-wrap:pretty">Perawatan dan pembersihan septic tank secara profesional untuk menjaga fungsinya dalam jangka panjang.</p>
             </div>
@@ -306,10 +323,10 @@
             </a>
           </article>
           <article data-reveal="up" data-delay="200" data-hovercard style="background:#FFFFFF;border:1px solid #E7ECE3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.22,.61,.36,1), box-shadow .4s ease, border-color .4s ease" data-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(24,48,32,.12);border-color:#D6E0C8">
-            <div style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
+            <div data-svcmedia style="position:relative;height:172px;overflow:hidden;background:#5C6A57">
               <div data-zoom style="position:absolute;inset:0;transition:transform .7s cubic-bezier(.22,.61,.36,1)"><img src="assets/v3-110.png" alt="Penyedotan limbah" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block" /></div>
             </div>
-            <div style="padding:22px 22px 0;flex:1">
+            <div data-svcbody style="padding:22px 22px 0;flex:1">
               <h3 style="font-size:16.5px;font-weight:700;color:#243026">Sedot Limbah</h3>
               <p style="margin-top:11px;font-size:13px;line-height:1.75;color:#83907F;text-wrap:pretty">Layanan penyedotan limbah untuk kebutuhan rumah tangga maupun usaha, termasuk limbah dapur dan lemak.</p>
             </div>
@@ -344,21 +361,21 @@
           <p style="margin-top:18px;font-size:14.5px;line-height:1.85;color:#6C796E;text-wrap:pretty">Kami hadir bukan sekadar memberi layanan, tapi memastikan setiap masalah selesai dengan rapi, cepat, dan dapat dipercaya. Fokus kami: kenyamanan Anda.</p>
         </div>
         <div style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px">
-          <div data-reveal="up" data-delay="0" style="background:#F5F7F2;border-radius:14px;padding:30px 26px 32px">
+          <div data-reveal="up" data-delay="0" data-vcard style="background:#F5F7F2;border-radius:14px;padding:30px 26px 32px">
             <span style="width:48px;height:48px;border-radius:12px;background:#FFFFFF;display:grid;place-items:center;box-shadow:0 6px 16px rgba(24,48,32,.06)">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6F8F45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"></path><circle cx="12" cy="12" r="2.6"></circle></svg>
             </span>
             <span style="margin-top:20px;display:block;font-size:11px;font-weight:700;letter-spacing:.14em;color:#6F8F45">OUR VISION</span>
             <p style="margin-top:12px;font-size:14.5px;line-height:1.8;color:#3E4C40;text-wrap:pretty">Menjadi layanan sedot WC dan saluran air yang paling terpercaya, dengan solusi yang cepat dan tepat.</p>
           </div>
-          <div data-reveal="up" data-delay="120" style="background:#F5F7F2;border-radius:14px;padding:30px 26px 32px">
+          <div data-reveal="up" data-delay="120" data-vcard style="background:#F5F7F2;border-radius:14px;padding:30px 26px 32px">
             <span style="width:48px;height:48px;border-radius:12px;background:#FFFFFF;display:grid;place-items:center;box-shadow:0 6px 16px rgba(24,48,32,.06)">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6F8F45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="4"></circle><circle cx="12" cy="12" r=".9" fill="#6F8F45"></circle></svg>
             </span>
             <span style="margin-top:20px;display:block;font-size:11px;font-weight:700;letter-spacing:.14em;color:#6F8F45">OUR MISSION</span>
             <p style="margin-top:12px;font-size:14.5px;line-height:1.8;color:#3E4C40;text-wrap:pretty">Memberikan layanan teknis yang rapi, responsif, dan transparan, dengan pendekatan yang mudah dijangkau oleh masyarakat.</p>
           </div>
-          <div data-reveal="up" data-delay="240" style="background:#183020;border-radius:14px;padding:30px 26px 32px">
+          <div data-reveal="up" data-delay="240" data-vcard style="background:#183020;border-radius:14px;padding:30px 26px 32px">
             <span style="width:48px;height:48px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A8BE63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 4.5 6.5v5.2c0 4.3 3 7.6 7.5 8.8 4.5-1.2 7.5-4.5 7.5-8.8V6.5z"></path><path d="M9 12l2.2 2.2L15.5 10"></path></svg>
             </span>
@@ -381,7 +398,7 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"></path><path d="M13 6l6 6-6 6"></path></svg>
           </a>
         </div>
-        <div data-reveal="left" style="flex:1.1 1 430px;min-width:280px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px">
+        <div data-reveal="left" data-vidgrid style="flex:1.1 1 430px;min-width:280px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px">
           <div data-vwrap style="position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#2A3A2C;box-shadow:0 14px 32px rgba(24,48,32,.14)">
             <video data-vid poster="assets/v1-1_5.png" src="assets/video-1.mp4" style="width:100%;height:100%;object-fit:cover;display:block;background:#2A3A2C"></video>
             <button data-playbtn  aria-label="Putar video Sedot WC di lokasi pelanggan" style="position:absolute;inset:0;width:100%;border:none;padding:0;background:linear-gradient(180deg, rgba(13,28,17,.12) 0%, rgba(13,28,17,.62) 100%);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:12px;cursor:pointer;transition:background .35s ease" data-hover="background:linear-gradient(180deg, rgba(13,28,17,.2) 0%, rgba(13,28,17,.72) 100%)">
