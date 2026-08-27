@@ -22,6 +22,9 @@
   @keyframes heroIn { from { opacity:0; transform:translateY(34px) scale(.97) } to { opacity:1; transform:none } }
   @keyframes waPulse { 0% { transform:scale(1); opacity:.55 } 70% { transform:scale(1.9); opacity:0 } 100% { transform:scale(1.9); opacity:0 } }
   @keyframes vspin { to { transform:translate(-50%,-50%) rotate(360deg) } }
+  [data-field]::placeholder { color:#A3AEA0; }
+  [data-field]:focus { border-color:#6F8F45 !important; box-shadow:0 0 0 3px rgba(111,143,69,.14); outline:none; }
+  [data-field][data-invalid] { border-color:#D98878 !important; box-shadow:0 0 0 3px rgba(217,136,120,.16) !important; }
   @media (max-width: 620px) {
     section[data-screen-label="Who We Are"], section[data-screen-label="What We Offer"], section[data-screen-label="Our Value"],
     section[data-screen-label="Dokumentasi"], section[data-screen-label="Proses Layanan"], section[data-screen-label="FAQ"],
@@ -578,7 +581,7 @@
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7.5 3L13.5 21z"></path></svg>
                 Lihat Rute
               </a>
-              <a href="https://www.google.com/maps?q=-6.2612974,106.8723216&amp;z=17&amp;hl=id" target="_blank" rel="noopener" style="flex:1 1 150px;display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #D6DED0;color:#315B3A;padding:15px 20px;border-radius:100px;font-size:12.5px;font-weight:700;transition:background .3s ease, border-color .3s ease" data-hover="background:#F5F7F2;border-color:#B9C7AC;color:#315B3A">
+              <a href="https://www.google.com/maps?q=-6.2612974,106.8723216&amp;z=17&amp;hl=id" target="_blank" rel="noopener" style="flex:1 1 150px;display:inline-flex;align-items:center;justify-content:center;gap:9px;border-width:1px;border-style:solid;border-color:#D6DED0;color:#315B3A;padding:15px 20px;border-radius:100px;font-size:12.5px;font-weight:700;transition:background .3s ease, border-color .3s ease" data-hover="background:#F5F7F2;border-color:#B9C7AC;color:#315B3A">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#315B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"></path><path d="M20 4l-8.5 8.5"></path><path d="M18 14v5a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V7.5A1.5 1.5 0 0 1 5 6h5"></path></svg>
                 Buka di Google Maps
               </a>
@@ -589,6 +592,58 @@
               <iframe src="map.html" title="Peta lokasi Sedotin" style="width:100%;height:100%;border:0;display:block"></iframe>
             </div>
           </div>
+        </div>
+
+        <div data-reveal="up" style="margin-top:20px;background:#F5F7F2;border:1px solid #E2E8DA;border-radius:14px;padding:clamp(24px,3vw,34px)">
+          <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px">
+            <div>
+              <h3 style="font-size:clamp(19px,2.2vw,24px);font-weight:800;letter-spacing:-.015em;color:#243026;text-wrap:balance">Pesan Layanan Lewat WhatsApp</h3>
+              <p style="margin-top:10px;max-width:520px;font-size:13.5px;line-height:1.8;color:#6C796E;text-wrap:pretty">Isi data di bawah, lalu tekan kirim. Pesan otomatis tersusun rapi di WhatsApp kami — Anda tinggal menekan tombol kirim.</p>
+            </div>
+            <span style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:100px;background:#E7EEDA">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#315B3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5V12l3 2"></path></svg>
+              <span style="font-size:11px;font-weight:700;letter-spacing:.06em;color:#315B3A">DIBALAS 24 JAM</span>
+            </span>
+          </div>
+
+          <form data-orderform style="margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
+            <label style="display:flex;flex-direction:column;gap:8px">
+              <span style="font-size:12px;font-weight:700;letter-spacing:.02em;color:#3E4C40">Nama <span style="color:#C0603F">*</span></span>
+              <input data-field name="nama" type="text" autocomplete="name" placeholder="Nama Anda" style="width:100%;background:#FFFFFF;border-width:1px;border-style:solid;border-color:#D6DED0;border-radius:10px;padding:14px 15px;font-family:inherit;font-size:13.5px;color:#243026;transition:border-color .25s ease, box-shadow .25s ease"  />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px">
+              <span style="font-size:12px;font-weight:700;letter-spacing:.02em;color:#3E4C40">Nomor WhatsApp <span style="color:#C0603F">*</span></span>
+              <input data-field name="wa" type="tel" inputmode="numeric" autocomplete="tel" placeholder="Contoh: 081234567890" style="width:100%;background:#FFFFFF;border-width:1px;border-style:solid;border-color:#D6DED0;border-radius:10px;padding:14px 15px;font-family:inherit;font-size:13.5px;color:#243026;transition:border-color .25s ease, box-shadow .25s ease"  />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px">
+              <span style="font-size:12px;font-weight:700;letter-spacing:.02em;color:#3E4C40">Jenis Layanan <span style="color:#C0603F">*</span></span>
+              <select data-field name="layanan" style="width:100%;background:#FFFFFF;border-width:1px;border-style:solid;border-color:#D6DED0;border-radius:10px;padding:14px 15px;font-family:inherit;font-size:13.5px;color:#243026;appearance:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%236F8F45%27 stroke-width=%272.2%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M6 9.5l6 6 6-6%27/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:right 14px center;background-size:16px 16px;padding-right:42px;cursor:pointer;transition:border-color .25s ease, box-shadow .25s ease" >
+                <option value="">Pilih jenis layanan</option>
+                <option value="Sedot WC Penuh">Sedot WC Penuh</option>
+                <option value="Sedot Septic Tank">Sedot Septic Tank</option>
+                <option value="WC &amp; Saluran Mampet">WC &amp; Saluran Mampet</option>
+                <option value="Service Saluran Air">Service Saluran Air</option>
+                <option value="Pembersihan Septic Tank">Pembersihan Septic Tank</option>
+                <option value="Sedot Limbah">Sedot Limbah</option>
+                <option value="Lainnya">Lainnya / belum yakin</option>
+              </select>
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px">
+              <span style="font-size:12px;font-weight:700;letter-spacing:.02em;color:#3E4C40">Alamat / Lokasi <span style="color:#C0603F">*</span></span>
+              <input data-field name="lokasi" type="text" placeholder="Kelurahan, kecamatan, atau patokan" style="width:100%;background:#FFFFFF;border-width:1px;border-style:solid;border-color:#D6DED0;border-radius:10px;padding:14px 15px;font-family:inherit;font-size:13.5px;color:#243026;transition:border-color .25s ease, box-shadow .25s ease"  />
+            </label>
+            <label style="grid-column:1/-1;display:flex;flex-direction:column;gap:8px">
+              <span style="font-size:12px;font-weight:700;letter-spacing:.02em;color:#3E4C40">Keluhan / Kebutuhan</span>
+              <textarea data-field name="keluhan" rows="3" placeholder="Contoh: WC penuh, air tidak turun sejak dua hari" style="width:100%;background:#FFFFFF;border-width:1px;border-style:solid;border-color:#D6DED0;border-radius:10px;padding:14px 15px;font-family:inherit;font-size:13.5px;line-height:1.7;color:#243026;resize:vertical;transition:border-color .25s ease, box-shadow .25s ease" ></textarea>
+            </label>
+            <div style="grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px">
+              <button type="submit" style="display:inline-flex;align-items:center;gap:10px;background:#6F8F45;color:#FFFFFF;border:none;padding:16px 28px;border-radius:100px;font-size:13.5px;font-weight:700;white-space:nowrap;cursor:pointer;transition:background .3s ease, transform .3s ease, box-shadow .3s ease" style-hover="background:#315B3A;transform:scale(1.02);box-shadow:0 12px 28px rgba(49,91,58,.24)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M17.6 14.3c-.3-.2-1.9-.9-2.1-1-.3-.1-.5-.2-.7.1l-1 1.2c-.2.2-.3.2-.6.1-1.5-.7-2.7-1.9-3.4-3.4-.1-.2-.1-.4.1-.6l1-1c.2-.2.1-.5 0-.7-.1-.2-.8-1.8-1-2.1-.2-.4-.5-.4-.8-.4h-.6c-.3 0-.7.2-1 .5-1.1 1.1-1.3 2.6-.7 4.2.8 2.1 2.7 4.5 5.7 5.9 1.7.8 3.4 1 4.6.1.4-.3.7-.8.8-1.2.1-.4.1-.8 0-1zM12 2a10 10 0 0 0-8.7 15L2 22l5.2-1.3A10 10 0 1 0 12 2z"></path></svg>
+                Kirim ke WhatsApp
+              </button>
+              <span data-formmsg style="font-size:12.5px;font-weight:600;color:#C0603F"></span>
+            </div>
+          </form>
         </div>
       </div>
     </section>
@@ -852,6 +907,36 @@
       var p = v.play();
       if (p && p.catch) p.catch(function () { v.muted = true; v.play(); });
     });
+  });
+
+
+  /* form pemesanan -> WhatsApp */
+  var orderForm = document.querySelector('[data-orderform]');
+  if (orderForm) orderForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var el = orderForm.elements;
+    var val = function (n) { return ((el[n] && el[n].value) || '').trim(); };
+    var msgEl = orderForm.querySelector('[data-formmsg]');
+    var setMsg = function (t) { if (msgEl) msgEl.textContent = t || ''; };
+    var bad = null;
+    ['nama', 'wa', 'layanan', 'lokasi'].forEach(function (n) {
+      var fld = el[n];
+      if (!fld) return;
+      if (val(n)) { fld.removeAttribute('data-invalid'); fld.style.removeProperty('border-color'); }
+      else { fld.setAttribute('data-invalid', ''); fld.style.setProperty('border-color', '#D98878', 'important'); if (!bad) bad = fld; }
+    });
+    if (bad) { setMsg('Lengkapi dulu kolom bertanda *'); bad.focus(); return; }
+    if (val('wa').replace(/[^0-9]/g, '').length < 9) {
+      el.wa.setAttribute('data-invalid', '');
+      el.wa.style.setProperty('border-color', '#D98878', 'important');
+      setMsg('Nomor WhatsApp belum benar');
+      el.wa.focus();
+      return;
+    }
+    setMsg('');
+    var lines = ['Halo Sedotin, saya ingin memesan layanan.', '', 'Nama: ' + val('nama'), 'No. WhatsApp: ' + val('wa'), 'Jenis layanan: ' + val('layanan'), 'Alamat / lokasi: ' + val('lokasi')];
+    if (val('keluhan')) lines.push('Keluhan: ' + val('keluhan'));
+    window.open('https://wa.me/6281234567890?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
   });
 
   /* counters */
